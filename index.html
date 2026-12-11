@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stop &amp; Dance — merci pour la danse</title>
+  <meta name="description" content="Stop &amp; Dance s'arrête. Un mot de remerciement à toutes celles et ceux qui ont partagé ce chemin.">
+  <meta name="theme-color" content="#F8F3EA">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&display=swap" rel="stylesheet">
+  <script defer data-domain="stopand.dance" src="https://plausible.aujourduy.fr/js/script.js"></script>
+  <style>
+    :root { --cream: #F8F3EA; --ink: #2D231C; --terracotta: #BF462E; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      background: var(--cream); color: var(--ink);
+      font-family: 'Fraunces', Georgia, serif;
+    }
+    main {
+      position: relative; overflow: hidden; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      padding: 4rem 1.5rem;
+    }
+    .blob { position: absolute; border-radius: 50%; filter: blur(64px); pointer-events: none;
+            animation: breathe 14s ease-in-out infinite; }
+    .blob-1 { width: 28rem; height: 28rem; top: -8rem; left: -8rem; background: rgba(191,70,46,.10); }
+    .blob-2 { width: 32rem; height: 32rem; bottom: -10rem; right: -6rem; background: rgba(108,157,154,.15);
+              animation-duration: 18s; animation-delay: -6s; }
+    article { position: relative; width: 100%; max-width: 42rem; text-align: center; }
+    .logo { width: 4rem; height: 4rem; border-radius: 50%; box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+    h1 { margin: 1.5rem 0 0; font-weight: 400; font-size: 2.25rem; letter-spacing: -.025em; color: var(--terracotta); }
+    .line { margin: 2rem auto 0; width: 4rem; height: 1px; background: rgba(191,70,46,.4); }
+    .text { margin-top: 2.5rem; font-size: 1.125rem; line-height: 1.625; color: rgba(45,35,28,.9); }
+    .text p { margin: 0 0 1.5rem; }
+    .closing { margin: 3rem 0 0; font-style: italic; font-size: 1.5rem; line-height: 1.375; color: var(--terracotta); }
+    .closing br { display: none; }
+    .rise { opacity: 0; animation: rise 1.2s ease-out forwards; }
+    @media (min-width: 640px) {
+      main { padding: 6rem 1.5rem; }
+      .logo { width: 5rem; height: 5rem; }
+      h1 { font-size: 3rem; }
+      .text { font-size: 1.25rem; }
+      .closing { font-size: 1.875rem; }
+      .closing br { display: inline; }
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1) translate(0, 0); }
+      50%      { transform: scale(1.08) translate(1.5%, -2%); }
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .blob, .rise { animation: none; opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+
+    <article>
+      <img class="logo rise" src="/logo.png" alt="">
+      <h1 class="rise" style="animation-delay:.15s">Stop &amp; Dance</h1>
+      <div class="line rise" style="animation-delay:.3s"></div>
+
+      <!-- ✏️ TEXTE DE LA PAGE : modifier uniquement entre ici… -->
+      <div class="text rise" style="animation-delay:.45s">
+        <p>Bonjour à tous,</p>
+        <p>
+          Ayant un bébé adorable mais qui demande énormément de temps et d'énergie,
+          je préfère arrêter ce site et me consacrer à cette vie qui pousse.
+          C'est ma nouvelle danse de la vie.
+        </p>
+        <p>
+          Je vous souhaite à tous bonne continuation dans toutes vos danses et je vous
+          remercie d'avoir partagé notre chemin pour un temps, d'une manière ou d'une autre.
+        </p>
+      </div>
+
+      <p class="closing rise" style="animation-delay:.7s">
+        Que nos danses soient vivantes<br>
+        et nos vies dansantes.
+      </p>
+      <!-- …et là ✏️ -->
+    </article>
+  </main>
+</body>
+</html>
